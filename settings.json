@@ -1,7 +1,7 @@
 {
   "name": "XP_bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "bott",
     "password": "",
     "type": "offline"
   },
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "DarkZyroxback"
+      "password": "server2121"
     },
     "anti-afk": {
       "enabled": true,
